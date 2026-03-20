@@ -1,0 +1,13 @@
+.wrapper {
+  margin-top: 20px;
+}
+
+.list {
+  padding: 0;
+  margin: 0;
+}
+
+.empty {
+  color: #777;
+  font-style: italic;
+}
